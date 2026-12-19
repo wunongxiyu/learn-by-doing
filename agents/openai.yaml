@@ -1,0 +1,4 @@
+interface:
+  display_name: 边做边学
+  short_description: 一句话启动技术带学，逐个问清目标，再从实操做到可复查的结果
+  default_prompt: 用 $learn-by-doing 带我学习一项技术。
